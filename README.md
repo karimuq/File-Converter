@@ -18,10 +18,10 @@
 
 | Platform | File | Size | Download |
 | :--- | :--- | :--- | :--- |
-| **Windows (x64)** | `File-Converter-1.0.0.exe` | 96.0 MB | [Download for Windows](https://github.com/karimuq/File-Converter/raw/Master/File-Converter-1.0.0.exe) |
+| **Windows (x64)** | `File-Converter-Setup-1.0.0.exe` | 150.7 MB | [Download for Windows](https://github.com/karimuq/File-Converter/raw/Master/File-Converter-Setup-1.0.0.exe) |
 | **Android** | `File-Converter-1.0.0.apk` | 17.3 MB | [Download for Android](https://github.com/karimuq/File-Converter/raw/Master/File-Converter-1.0.0.apk) |
 
-> **Windows:** Portable executable — double-click to run, no installation required.  
+> **Windows:** Run `File-Converter-Setup-1.0.0.exe` to install with Desktop & Start Menu shortcuts (includes built-in Update & Uninstall).  
 > **Android:** Standalone APK for Android 7.0+ (API 24+).
 
 ---
